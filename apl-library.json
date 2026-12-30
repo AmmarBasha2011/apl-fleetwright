@@ -1,0 +1,20 @@
+{
+  "name": "fleetwright",
+  "package": "fleetwright",
+  "version": "1.0.0",
+  "title": "مكتبة fleetwright للغة APL",
+  "description": "مكتبة fleetwright للغة APL. كلمات عربية للغة APL تلف حزمة fleetwright.",
+  "entry": "fleetwright_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fleetwright"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fleetwright"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fleetwright"
+}
